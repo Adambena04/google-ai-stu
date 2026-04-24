@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter", sans-serif;
+  --font-mono: "ui-monospace", monospace;
+  
+  --color-brand-accent: #FFD700;
+  --color-brand-accent-dark: #C5A000;
+  --color-brand-success: #10B981;
+  --color-brand-bg: #050505;
+  --color-brand-card: #121212;
+  --color-brand-text: #FFFFFF;
+  --color-brand-muted: #A0A0A0;
+  --color-brand-border: #262626;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-brand-text font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-sans tracking-tight;
+  }
+}
+
+.minimal-card {
+  @apply bg-brand-card border border-brand-border rounded-2xl p-6 transition-all duration-300;
+}
+
+.minimal-card:hover {
+  @apply border-brand-accent/50 shadow-[0_0_20px_-5px_rgba(255,215,0,0.1)];
+}
+
+.status-badge {
+  @apply bg-brand-accent text-brand-bg px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest;
+}
+
+.section-label {
+  @apply text-[10px] uppercase tracking-[0.3em] text-brand-accent font-bold;
+}
+
+.glass-nav {
+  @apply bg-brand-bg/80 backdrop-blur-xl border-b border-brand-border;
+}
